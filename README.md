@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am a Senior Software Engineer specializing in AI-powered mobile solutions, combining technical expertise with a passion for creating innovative and user-focused applications.
+I am a Staff Software Engineer specializing in AI-powered mobile solutions, combining technical expertise with a passion for creating innovative and user-focused applications.
 
 What I Do:
 
